@@ -1,43 +1,45 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Link's Website</title>
 
+    <!-- Load the Open Sans font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 
+    <!-- Link to the page's styles -->
     <link rel="stylesheet" href="contact.css">
 </head>
 <body>
+    <!-- Navigation links -->
     <div class="navigation">
-    <a href="homepage.html">Home Page</a>
-    <a href="contact.html">Contact Me</a>
-    <a href="myphotos.html">My Photos</a>
-</div>
+        <a href="homepage.html">Home Page</a>
+        <a href="contact.html">Contact Me</a>
+        <a href="myphotos.html">My Photos</a>
+    </div>
 
     <div class="title">
         <h1>Contact me</h1>
     </div>
-    
-    
-    
-    
+
+    <!-- Fields for the visitor's contact details and message -->
     <div class="contactMe">
+        <label for="name">Your name</label>
+        <input type="text" id="name" placeholder="Enter your name">
 
-    <label for="name">Your name</label>
-    <input type="text" id="name" placeholder="Enter your name">
+        <label for="email">Your email</label>
+        <input type="email" id="email" placeholder="Enter your email">
 
-    <label for="email">Your email</label>
-    <input type="email" id="email" placeholder="Enter your email">
+        <label for="phone-number">Your phone number</label>
+        <input type="tel" id="phone-number" placeholder="Enter your phone number">
 
-    <label for="phone-number">Your phone number</label>
-    <input type="tel" id="phone-number" placeholder="Enter your phone number">
+        <label for="message">Your message</label>
+        <textarea id="message" rows="4" placeholder="Write a message"></textarea>
 
-    <label for="message">Your message</label>
-    <textarea id="message" rows="4" placeholder="Write a message"></textarea>
-
-    <button type="button">Send Message</button>
-</div>
+        <button type="button">Send Message</button>
+    </div>
+</body>
+</html>

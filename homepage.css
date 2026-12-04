@@ -1,17 +1,20 @@
+/* Default font, text color, and page background */
 body {
-    font-family: "Open Sans", sans-serif; /*text font */
-    font-optical-sizing: auto; 
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
     color: black;
     background-color: #adebb3; /* Mint green */
 }
+
+/* Arrange navigation links horizontally with space between them */
 .navigation {
-    display: flex;/*placed horizontally*/
-    justify-content: space-between;/*controls horizontal spacing*/
-    align-items: center;/*lined up vertically*/
-    padding: 0 100px;/*add padding to the left and right*/
-    border-bottom: 2px solid black;/*add a border to the bottom of the navigation bar*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    border-bottom: 2px solid black;
 }
 
 .title {
@@ -19,6 +22,7 @@ body {
     padding: 20px;
 }
 
+/* Display the photo and about text side by side */
 .about-container {
     display: flex;
     align-items: center;
@@ -28,32 +32,33 @@ body {
 .photos {
     width: 600px;
     max-width: 100%;
-    height: auto; /* So the image isn't stretched */
+    height: auto; /* Keep the image's original proportions */
     border-radius: 20px;
 }
 
 .About {
-    flex: 1;
+    flex: 1; /* Use the remaining space */
     text-align: left;
     padding: 20px;
 }
 
+/* Stack the photo and text vertically on smaller screens */
 @media (max-width: 700px) {
     .about-container {
         flex-direction: column;
-        /* Stack the photo and text vertically on smaller screens */
     }
 }
+
+/* Center the contact section and limit its width */
 .contactMe {
-    /* Center the form and give it some padding */
     max-width: 500px;
     margin: 40px auto;
     padding: 20px;
 }
 
+/* Give the input fields and message box matching styles */
 .contactMe input,
 .contactMe textarea {
-    /* Style the input fields and textarea */
     display: block;
     box-sizing: border-box;
     width: 100%;
@@ -66,8 +71,8 @@ body {
     background-color: white;
 }
 
+/* Style the Send Message button */
 .contactMe button {
-    /* Style the submit button */
     display: block;
     padding: 12px 24px;
     border: none;
@@ -78,13 +83,13 @@ body {
     cursor: pointer;
 }
 
+/* Darken the button when the pointer is over it */
 .contactMe button:hover {
-    /* Change the button color on hover */
     background-color: #1d5c4d;
 }
 
+/* Make navigation links bold and remove their underlines */
 .navigation a {
-    /*set the navigation links to be black and remove the underline*/
     color: black;
     font-family: "Open Sans", sans-serif;
     font-size: 24px;
